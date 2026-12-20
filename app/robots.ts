@@ -7,3 +7,5 @@ export default function robots() {
         sitemap: domain + "/sitemap.xml",
       };
 }
+
+export const dynamic = "force-static";

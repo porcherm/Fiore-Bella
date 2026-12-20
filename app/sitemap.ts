@@ -8,3 +8,5 @@ export default function sitemap() {
         ...products.map((p) => "/produto/" + p.slug),
       ].map((path) => ({ url: domain + path }));
 }
+
+export const dynamic = "force-static";

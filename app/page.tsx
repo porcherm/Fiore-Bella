@@ -22,9 +22,9 @@ export default function Home() {
     <>
       <section className="hero">
         <picture>
-          <source media="(max-width:700px)" srcSet="/images/hero-mobile.webp" />
+          <source media="(max-width:700px)" srcSet={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/hero-mobile.webp`} />
           <Image
-            src="/images/hero.webp"
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/hero.webp`}
             alt="Buquê de rosas rosadas e brancas com ramos de eucalipto"
             fill
             loading="eager"

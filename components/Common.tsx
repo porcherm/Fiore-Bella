@@ -7,7 +7,7 @@ import { Product, alt } from "../data/products";
 export function Brand() {
   return (
     <Link href="/" className="brand">
-      <Image alt="" src="/icon.svg" width={45} height={55} />
+      <Image alt="" src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/icon.svg`} width={45} height={55} />
       <span>
         Fiore Bella<small>Floricultura</small>
       </span>
@@ -17,7 +17,7 @@ export function Brand() {
 export function Photo({ id }: { id: number }) {
   return (
     <Image
-      src={"/images/" + id + ".webp"}
+      src={(process.env.NEXT_PUBLIC_BASE_PATH || "") + "/images/" + id + ".webp"}
       alt={alt[id]}
       width={412}
       height={412}
