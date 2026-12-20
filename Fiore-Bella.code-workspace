@@ -1,0 +1,11 @@
+{
+  "folders": [{ "name": "Fiore Bella", "path": "." }],
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {"label":"Instalar dependências","type":"shell","command":"npm ci","problemMatcher":[]},
+      {"label":"Iniciar Fiore Bella","type":"shell","command":"npm run dev","problemMatcher":[],"group":{"kind":"build","isDefault":true}},
+      {"label":"Primeira execução","dependsOrder":"sequence","dependsOn":["Instalar dependências","Iniciar Fiore Bella"],"problemMatcher":[]}
+    ]
+  }
+}
