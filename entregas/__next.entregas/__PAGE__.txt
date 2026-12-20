@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:I[7121,[],""]
+4:I[4581,[],""]
+9:"static/chunks/378-08dd0bc3e2501fdb.js"
+a:"static/chunks/app/entregas/page-dfc4df16c70270ef.js"
+b:I[8349,["378","$9","486","$a"],"WA"]
+c:I[8437,["378","$9","486","$a"],"Image"]
+d:I[484,[],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[484,[],"$11"]
+13:"MetadataBoundary"
+14:I[484,[],"$13"]
+15:I[6869,[],"IconMark"]
+6:X
+6:C
+7:X
+8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"wrap","children":[["$","div",null,{"className":"split","children":[["$","div",null,{"children":[["$","h1",null,{"children":"Entrega de flores"}],["$","p",null,{"children":["A Fiore Bella realiza entregas. ","Quer surpreender alguém? Consulte nossa equipe para verificar disponibilidade, regiões atendidas, valores e prazos de entrega."]}],["$","p",null,{"children":"Na conversa, indique o produto, a data desejada e o bairro de destino."}],["$","$Lb",null,{"delivery":true,"children":"Consultar entrega"}]]}],["$","figure",null,{"children":[["$","$Lc",null,{"src":"/Fiore-Bella/images/6.webp","alt":"Rosas em tons de pêssego e creme","width":412,"height":412}],["$","figcaption",null,{"children":"Imagem ilustrativa"}]]}]]}],["$","h2",null,{"children":"Perguntas frequentes"}],[["$","details","Qual é o valor da entrega?",{"children":[["$","summary",null,{"children":"Qual é o valor da entrega?"}],["$","p",null,{"children":"Consulte a floricultura. O valor depende do endereço e das condições do pedido."}]]}],["$","details","Quais regiões são atendidas?",{"children":[["$","summary",null,{"children":"Quais regiões são atendidas?"}],["$","p",null,{"children":"Informe a cidade e o bairro pelo WhatsApp para verificar se a equipe atende o destino."}]]}],["$","details","Posso escolher a data?",{"children":[["$","summary",null,{"children":"Posso escolher a data?"}],["$","p",null,{"children":"Indique a data desejada e aguarde a confirmação do prazo pela equipe antes de fechar o pedido."}]]}],["$","details","Como presentear alguém à distância?",{"children":[["$","summary",null,{"children":"Como presentear alguém à distância?"}],["$","p",null,{"children":"Escolha o presente, confirme a entrega na região e combine com a equipe os dados necessários para identificar quem vai receber o pedido."}]]}]]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$7"}}]]
+1:[["children",{"s":"entregas","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Entrega de flores em Cachoeirinha | Fiore Bella"}],["$","meta","1",{"name":"description","content":"Saiba como consultar regiões atendidas, prazos e valores de entrega de flores com a Fiore Bella."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Entrega de flores em Cachoeirinha | Fiore Bella"}],["$","meta","4",{"property":"og:description","content":"Saiba como consultar regiões atendidas, prazos e valores de entrega de flores com a Fiore Bella."}],["$","meta","5",{"property":"og:site_name","content":"Fiore Bella Floricultura"}],["$","meta","6",{"property":"og:locale","content":"pt_BR"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Entrega de flores em Cachoeirinha | Fiore Bella"}],["$","meta","10",{"name":"twitter:description","content":"Saiba como consultar regiões atendidas, prazos e valores de entrega de flores com a Fiore Bella."}],["$","link","11",{"rel":"icon","href":"/Fiore-Bella/icon.svg?0622edd6e8c2fd44","type":"image/svg+xml","sizes":"any"}],["$","$L15","12",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$7"}},"u":"$@17","b":"xeM_5-fYqFuKcy5LEKMp-"}
+f:null
+17:true
+7:300
+7:C
+5:"$undefined"
+16:"$undefined"
+10:"$undefined"

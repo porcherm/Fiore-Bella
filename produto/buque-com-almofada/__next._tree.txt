@@ -1,0 +1,5 @@
+:HL["/Fiore-Bella/_next/static/css/29dc8960271b116c.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"buque-com-almofada","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"produto","h":64,"c":"$Q2"}]]
+0:{"b":"xeM_5-fYqFuKcy5LEKMp-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
